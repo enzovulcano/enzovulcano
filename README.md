@@ -27,7 +27,7 @@ Projeto meu, criado e mantido por mim do zero. A **[VulcanoPay](https://vulcanop
 
 **API pública** v1 com chaves por lojista, ambiente de teste (sandbox) e idempotência, para criar cobranças, consultar saldo e pedir saques.
 
-O código é privado. Feito com Next.js, TypeScript e PostgreSQL (Supabase), publicado na Vercel.
+O código é privado. Feito com Next.js, TypeScript e PostgreSQL.
 
 ## Stack do dia a dia
 
