@@ -37,8 +37,6 @@ O código é privado. Feito com Next.js, TypeScript e PostgreSQL (Supabase), pub
   <img alt="React" src="https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61dafb">
   <img alt="Node.js" src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=5fa04e">
   <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=4169e1">
-  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-161b22?style=flat-square&logo=supabase&logoColor=3ecf8e">
-  <img alt="Vercel" src="https://img.shields.io/badge/Vercel-161b22?style=flat-square&logo=vercel&logoColor=white">
 </p>
 
 <p align="center"><sub>feito com café, PIX e um vulcão</sub></p>
