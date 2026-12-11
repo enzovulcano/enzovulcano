@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="Enzo, desenvolvedor full-stack, construindo a VulcanoPay">
+  <defs>
+    <linearGradient id="glow" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#ff7a1a" stop-opacity=".95"/>
+      <stop offset=".55" stop-color="#b3122f" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#6d0f23" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="sky" cx="76%" cy="100%" r="80%">
+      <stop offset="0" stop-color="#3a0b18"/>
+      <stop offset="1" stop-color="#0b0d12"/>
+    </radialGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#ffffff" stroke-opacity=".035"/>
+    </pattern>
+    <style>
+      .t{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+      .name{font-size:64px;font-weight:800;fill:#fff;letter-spacing:-1.5px}
+      .role{font-size:21px;fill:#d9c3c9}
+      .tag{font-size:15px;fill:#ff9a55;font-family:ui-monospace,Menlo,Consolas,monospace}
+      .caret{animation:blink 1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+      .ember{fill:#ff8a3d;animation:rise 4s ease-in infinite;opacity:0}
+      .e2{animation-delay:.7s;animation-duration:3.4s}.e3{animation-delay:1.5s;animation-duration:4.4s}
+      .e4{animation-delay:2.2s;animation-duration:3.8s}.e5{animation-delay:3s;animation-duration:4.8s}
+      .e6{animation-delay:1s;animation-duration:3.6s}
+      @keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:.95}100%{transform:translateY(-190px);opacity:0}}
+      .pulse{animation:pulse 3.5s ease-in-out infinite;transform-origin:690px 150px}
+      @keyframes pulse{50%{opacity:.7}}
+      @media (prefers-reduced-motion:reduce){.ember,.caret,.pulse{animation:none}.ember{opacity:.6}}
+    </style>
+  </defs>
+  <rect width="900" height="280" fill="url(#sky)"/>
+  <rect width="900" height="280" fill="url(#grid)"/>
+  <ellipse class="pulse" cx="690" cy="150" rx="150" ry="70" fill="url(#glow)" opacity=".85"/>
+  <!-- vulcão -->
+  <path d="M470 280 L620 140 Q640 124 662 132 L690 142 L718 132 Q740 124 760 140 L910 280 Z" fill="#14070c"/>
+  <path d="M620 140 Q640 124 662 132 L690 142 L718 132 Q740 124 760 140 L748 150 Q720 138 690 152 Q660 138 632 150 Z" fill="#6d0f23"/>
+  <path d="M690 152 C682 190 700 215 676 280 L706 280 C722 220 700 190 690 152 Z" fill="#ff6a1a" opacity=".9"/>
+  <path d="M652 156 C650 190 636 225 622 280 L640 280 C656 230 660 190 664 160 Z" fill="#b3122f" opacity=".7"/>
+  <!-- brasas -->
+  <circle class="ember" cx="680" cy="138" r="3"/>
+  <circle class="ember e2" cx="700" cy="140" r="2.4"/>
+  <circle class="ember e3" cx="690" cy="136" r="3.4"/>
+  <circle class="ember e4" cx="668" cy="142" r="2"/>
+  <circle class="ember e5" cx="714" cy="138" r="2.6"/>
+  <circle class="ember e6" cx="692" cy="134" r="2"/>
+  <!-- texto -->
+  <text class="t tag" x="56" y="86">&gt; olá, mundo</text>
+  <text class="t name" x="52" y="152">Enzo</text>
+  <text class="t role" x="56" y="190">Desenvolvedor full-stack</text>
+  <text class="t tag" x="56" y="228">construindo a VulcanoPay<tspan class="caret"> ▍</tspan></text>
+</svg>
