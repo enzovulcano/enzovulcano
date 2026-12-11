@@ -3,9 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://vulcanopayments.com"><img alt="VulcanoPay" src="https://img.shields.io/badge/VulcanoPay-6d0f23?style=for-the-badge&logoColor=white"></a>
-  <img alt="Rio de Janeiro" src="https://img.shields.io/badge/Rio_de_Janeiro-161b22?style=for-the-badge">
-  <img alt="Full-stack" src="https://img.shields.io/badge/Full--stack-ff6a1a?style=for-the-badge&logoColor=white">
+  <a href="https://vulcanopayments.com"><img src="assets/tags.svg" alt="VulcanoPay, Rio de Janeiro, Full-stack"></a>
 </p>
 
 ## VulcanoPay

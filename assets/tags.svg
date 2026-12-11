@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="484" height="36" viewBox="0 0 484 36" role="img" aria-label="VulcanoPay, Rio de Janeiro, Full-stack">
+  <g font-family="Verdana, 'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2" text-anchor="middle">
+    <rect x="0" y="0" width="150" height="36" rx="18" fill="#6d0f23"/>
+    <text x="75" y="23" fill="#fff">VULCANOPAY</text>
+    <rect x="162" y="0" width="170" height="36" rx="18" fill="#161b22" stroke="#30363d"/>
+    <text x="247" y="23" fill="#fff">RIO DE JANEIRO</text>
+    <rect x="344" y="0" width="140" height="36" rx="18" fill="#ff6a1a"/>
+    <text x="414" y="23" fill="#fff">FULL-STACK</text>
+  </g>
+</svg>
