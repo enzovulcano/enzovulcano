@@ -8,16 +8,26 @@
   <img alt="Full-stack" src="https://img.shields.io/badge/Full--stack-ff6a1a?style=for-the-badge&logoColor=white">
 </p>
 
-## Agora
+## VulcanoPay
 
-Construo a **[VulcanoPay](https://vulcanopayments.com)**, um gateway de pagamentos PIX para quem vende na internet: cobranças, saques, divisão de vendas, antifraude e painel para o lojista. O código é privado, a obsessão por pagamento que não se perde é pública.
+Projeto meu, criado e mantido por mim do zero. A **[VulcanoPay](https://vulcanopayments.com)** é um gateway de pagamentos PIX: quem vende na internet cria a conta, é aprovado e passa a receber dos clientes por PIX, com o dinheiro, o extrato e os saques num painel só.
 
-## O que me move
+**Para quem vende**
+- Cobrança por PIX (QR Code e copia e cola), por link de pagamento, página de checkout ou API.
+- Painel com vendas, saldo, extrato, gráficos, clientes e notificações em tempo real.
+- Saques por chave PIX, divisão de vendas entre contas (split) e subcontas.
+- Webhooks para o sistema do lojista e integração com UTMify e pixels (Meta, TikTok, Telegram).
+- Cadastro de pessoa física e de empresa (CNPJ) com verificação de documentos e do rosto, e verificação em duas etapas.
+- Suporte por tickets dentro do painel.
 
-- **Dinheiro é inteiro.** Valores em centavos, do banco até a tela.
-- **Todo aviso pode chegar duas vezes.** Webhook se resolve com idempotência, não com esperança.
-- **Falhar fechado.** Na dúvida, o sistema segura o dinheiro e avisa uma pessoa.
-- **Menos código, mais certeza.** O melhor arquivo é o que eu não precisei escrever.
+**Para quem opera**
+- Painel de administração: aprovação de cadastros, lojistas, limites e taxas por empresa, saques, disputas (MED) e suporte.
+- Várias adquirentes ligadas ao mesmo sistema, com rotas, conferência de pagamentos e alertas quando uma cai.
+- Trilha de auditoria, regras antifraude e trava de segurança em ações sensíveis (troca de senha, chave nova, saque).
+
+**API pública** v1 com chaves por lojista, ambiente de teste (sandbox) e idempotência, para criar cobranças, consultar saldo e pedir saques.
+
+O código é privado. Feito com Next.js, TypeScript e PostgreSQL (Supabase), publicado na Vercel.
 
 ## Stack do dia a dia
 
