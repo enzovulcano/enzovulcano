@@ -2,10 +2,6 @@
   <img src="assets/banner.svg" alt="Enzo, desenvolvedor full-stack, construindo a VulcanoPay" width="100%">
 </p>
 
-<p align="center">
-  <a href="https://vulcanopayments.com"><img src="assets/tags.svg" alt="VulcanoPay, Rio de Janeiro, Full-stack"></a>
-</p>
-
 ## VulcanoPay
 
 Projeto meu, criado e mantido por mim do zero. A **[VulcanoPay](https://vulcanopayments.com)** é um gateway de pagamentos PIX: quem vende na internet cria a conta, é aprovado e passa a receber dos clientes por PIX, com o dinheiro, o extrato e os saques num painel só.
@@ -36,5 +32,3 @@ O código é privado. Feito com Next.js, TypeScript e PostgreSQL.
   <img alt="Node.js" src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=5fa04e">
   <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=4169e1">
 </p>
-
-<p align="center"><sub>feito com café, PIX e um vulcão</sub></p>
