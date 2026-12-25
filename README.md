@@ -1,34 +1,20 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="Enzo, desenvolvedor full-stack, construindo a VulcanoPay" width="100%">
-</p>
+# fg
 
-## VulcanoPay
+dev full stack. I build payment and shop software, from the database to the button.
 
-Projeto meu, criado e mantido por mim do zero. A **[VulcanoPay](https://vulcanopayments.com)** é um gateway de pagamentos PIX: quem vende na internet cria a conta, é aprovado e passa a receber dos clientes por PIX, com o dinheiro, o extrato e os saques num painel só.
+There is a better version of this page, made of blocks you can click: [richmen.codes](https://richmen.codes)
 
-**Para quem vende**
-- Cobrança por PIX (QR Code e copia e cola), por link de pagamento, página de checkout ou API.
-- Painel com vendas, saldo, extrato, gráficos, clientes e notificações em tempo real.
-- Saques por chave PIX, divisão de vendas entre contas (split) e subcontas.
-- Webhooks para o sistema do lojista e integração com UTMify e pixels (Meta, TikTok, Telegram).
-- Cadastro de pessoa física e de empresa (CNPJ) com verificação de documentos e do rosto, e verificação em duas etapas.
-- Suporte por tickets dentro do painel.
+## Projects
 
-**Para quem opera**
-- Painel de administração: aprovação de cadastros, lojistas, limites e taxas por empresa, saques, disputas (MED) e suporte.
-- Várias adquirentes ligadas ao mesmo sistema, com rotas, conferência de pagamentos e alertas quando uma cai.
-- Trilha de auditoria, regras antifraude e trava de segurança em ações sensíveis (troca de senha, chave nova, saque).
+- **[VulcanoPay](https://vulcanopayments.com)**: PIX gateway for people who sell online. API, checkout, webhooks and withdrawals.
+- **[Religa](https://religa.app)**: system for phone repair shops. Service orders, quotes over WhatsApp and warranty.
 
-**API pública** v1 com chaves por lojista, ambiente de teste (sandbox) e idempotência, para criar cobranças, consultar saldo e pedir saques.
+The code of both is private.
 
-O código é privado. Feito com Next.js, TypeScript e PostgreSQL.
+## Stack
 
-## Stack do dia a dia
+TypeScript, Next.js, React, Node.js and PostgreSQL.
 
-<p>
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178c6">
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=white">
-  <img alt="React" src="https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61dafb">
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=5fa04e">
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=4169e1">
-</p>
+## Contact
+
+[Instagram](https://www.instagram.com/enzo.vulcano) and [TikTok](https://www.tiktok.com/@naovalidou)
